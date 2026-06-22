@@ -1,0 +1,7 @@
+interface:
+  display_name: "Economics Research Workflow"
+  short_description: "Empirical economics research workflow."
+  default_prompt: "Use $economics-empirical-research-workflow to structure an empirical economics project with evidence chains, data logs, variable construction, model design, writing, and presentation outputs."
+
+policy:
+  allow_implicit_invocation: true
