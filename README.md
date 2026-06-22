@@ -1,7 +1,3 @@
-# economics-empirical-research-workflow
-README 可以写得简洁一点，说明这个 skill 是做什么的、适合什么场景、文件结构和怎么使用即可。你可以直接用下面这版：
-
-```markdown
 # Economics Empirical Research Workflow
 
 A Codex skill for full-cycle empirical research in economics, management, public policy, innovation studies, finance, labor, trade, regional economics, and related social science fields.
